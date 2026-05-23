@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { releaseReservation } from "@/lib/inventory";
 
 export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
+export const revalidate = 0;
 
 type Params = { params: { id: string } };
 

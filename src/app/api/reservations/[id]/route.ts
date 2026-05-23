@@ -3,6 +3,8 @@ import { jsonError } from "@/lib/http";
 import { getReservation } from "@/lib/inventory";
 
 export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
+export const revalidate = 0;
 
 type Params = { params: { id: string } };
 

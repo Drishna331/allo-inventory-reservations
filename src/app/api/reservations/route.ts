@@ -7,6 +7,8 @@ import { prisma } from "@/lib/prisma";
 import { createReservationSchema } from "@/lib/validation";
 
 export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
+export const revalidate = 0;
 
 export async function POST(request: Request) {
   const rawBody = await request.json().catch(() => null);
